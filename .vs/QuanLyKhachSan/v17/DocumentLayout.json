@@ -1,0 +1,1078 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|c:\\users\\triph\\downloads\\booking_web-main\\booking_web-main\\quanlykhachsan\\views\\publichome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publichome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\adminservice\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\adminservice\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\adminbooking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\adminbooking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\adminbooking\\bill.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\adminbooking\\bill.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\adminbooking\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\adminbooking\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\adminuser\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\adminuser\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\adminuser\\customer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\adminuser\\customer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publichome\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publichome\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publichome\\introduce.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publichome\\introduce.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\shared\\_layoutpublic.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\shared\\_layoutpublic.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publicbooking\\getbookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publicbooking\\getbookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\public\\publicroomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\public\\publicroomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\daos\\roomdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\daos\\roomdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\models\\quanlykhachsandbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\models\\quanlykhachsandbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publicmodules\\footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publicmodules\\footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publicmodules\\header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publicmodules\\header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\daos\\servicedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\daos\\servicedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\admin\\adminroomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\admin\\adminroomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\admin\\adminservicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\admin\\adminservicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\adminmodules\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\adminmodules\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\adminmodules\\header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\adminmodules\\header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publicroom\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publicroom\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\public\\publicbookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\public\\publicbookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\daos\\userdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\daos\\userdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\public\\khachsanapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\public\\khachsanapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publicroom\\detailroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publicroom\\detailroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\daos\\typedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\daos\\typedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\admin\\admintypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\admin\\admintypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\admintype\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\admintype\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\adminroom\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\adminroom\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publicauthentication\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publicauthentication\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publicroom\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publicroom\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publicauthentication\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publicauthentication\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publicauthentication\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publicauthentication\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publicauthentication\\checkotp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publicauthentication\\checkotp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publicauthentication\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publicauthentication\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\adminauthentication\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\adminauthentication\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\adminhome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\adminhome\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\public\\publichomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\public\\publichomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\public\\publicmodulescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\public\\publicmodulescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\views\\publichome\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\views\\publichome\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\admin\\adminhomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\admin\\adminhomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\admin\\adminmodulescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\admin\\adminmodulescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\admin\\adminbookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\admin\\adminbookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\admin\\adminusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\admin\\adminusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\daos\\roomcommentdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\daos\\roomcommentdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\public\\publicusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\controllers\\public\\publicusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\content\\css\\flaticon.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\content\\css\\flaticon.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\content\\css\\jquery.timepicker.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\content\\css\\jquery.timepicker.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\content\\css\\icomoon.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\content\\css\\icomoon.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\content\\css\\magnific-popup.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\content\\css\\magnific-popup.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\content\\css\\owl.carousel.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\content\\css\\owl.carousel.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\content\\css\\owl.theme.default.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\content\\css\\owl.theme.default.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\content\\css\\bootstrap-datepicker.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\content\\css\\bootstrap-datepicker.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\content\\css\\ionicons.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\content\\css\\ionicons.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\content\\css\\aos.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\content\\css\\aos.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\content\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\content\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\content\\css\\animate.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\WEBSITE.csproj|solutionrelative:quanlykhachsan\\content\\css\\animate.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\QuanLyKhachSan.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\controllers\\public\\publicroomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\controllers\\public\\publicroomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\QuanLyKhachSan.csproj|C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\quanlykhachsan\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CA79D76C-BD15-4578-B3F4-5D579F66BBD7}|QuanLyKhachSan\\QuanLyKhachSan.csproj|solutionrelative:quanlykhachsan\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicHome\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicHome\\Index.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicHome\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicHome\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bill.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminBooking\\Bill.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\AdminBooking\\Bill.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminBooking\\Bill.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\AdminBooking\\Bill.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:45:53.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicHome\\Contact.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicHome\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicHome\\Contact.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicHome\\Contact.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Customer.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminUser\\Customer.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\AdminUser\\Customer.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminUser\\Customer.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\AdminUser\\Customer.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminUser\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\AdminUser\\Index.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminUser\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\AdminUser\\Index.cshtml",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAK0AAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminBooking\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\AdminBooking\\Index.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminBooking\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\AdminBooking\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminBooking\\Detail.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\AdminBooking\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminBooking\\Detail.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\AdminBooking\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminService\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\AdminService\\Index.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminService\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\AdminService\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Introduce.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicHome\\Introduce.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicHome\\Introduce.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicHome\\Introduce.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicHome\\Introduce.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAADOAwAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_LayoutPublic.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\Shared\\_LayoutPublic.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\Shared\\_LayoutPublic.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\Shared\\_LayoutPublic.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\Shared\\_LayoutPublic.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RoomDao.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Daos\\RoomDao.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Daos\\RoomDao.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Daos\\RoomDao.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Daos\\RoomDao.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAjwBMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicRoom\\Search.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicRoom\\Search.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicRoom\\Search.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicRoom\\Search.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAACKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicAuthentication\\Register.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicAuthentication\\Register.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicAuthentication\\Register.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicAuthentication\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QuanLyKhachSanDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Models\\QuanLyKhachSanDBContext.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Models\\QuanLyKhachSanDBContext.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Models\\QuanLyKhachSanDBContext.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Models\\QuanLyKhachSanDBContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PublicBookingController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\PublicBookingController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Public\\PublicBookingController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\PublicBookingController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Public\\PublicBookingController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAGUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Web.config",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Web.config",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Web.config",
+              "RelativeToolTip": "QuanLyKhachSan\\Web.config",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAhwBcAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-11-24T18:08:36.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetBookings.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicBooking\\GetBookings.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicBooking\\GetBookings.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicBooking\\GetBookings.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicBooking\\GetBookings.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAACKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:25:03.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PublicRoomController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\PublicRoomController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Public\\PublicRoomController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\PublicRoomController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Public\\PublicRoomController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAACUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "KhachSanAPIController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\KhachSanAPIController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Public\\KhachSanAPIController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\KhachSanAPIController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Public\\KhachSanAPIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ServiceDao.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Daos\\ServiceDao.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Daos\\ServiceDao.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Daos\\ServiceDao.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Daos\\ServiceDao.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwDIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Menu.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminModules\\Menu.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\AdminModules\\Menu.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminModules\\Menu.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\AdminModules\\Menu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Header.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminModules\\Header.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\AdminModules\\Header.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminModules\\Header.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\AdminModules\\Header.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Header.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicModules\\Header.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicModules\\Header.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicModules\\Header.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicModules\\Header.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Footer.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicModules\\Footer.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicModules\\Footer.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicModules\\Footer.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicModules\\Footer.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminRoomController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminRoomController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Admin\\AdminRoomController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminRoomController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Admin\\AdminRoomController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminServiceController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminServiceController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Admin\\AdminServiceController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminServiceController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Admin\\AdminServiceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicRoom\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicRoom\\Index.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicRoom\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicRoom\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwCwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TypeDao.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Daos\\TypeDao.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Daos\\TypeDao.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Daos\\TypeDao.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Daos\\TypeDao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminRoom\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\AdminRoom\\Index.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminRoom\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\AdminRoom\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserDao.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Daos\\UserDao.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Daos\\UserDao.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Daos\\UserDao.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Daos\\UserDao.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA3wBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AdminModulesController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminModulesController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Admin\\AdminModulesController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminModulesController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Admin\\AdminModulesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DetailRoom.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicRoom\\DetailRoom.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicRoom\\DetailRoom.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicRoom\\DetailRoom.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicRoom\\DetailRoom.cshtml",
+              "ViewState": "AgIAAAABAAAAAAAAAAAUwCABAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicAuthentication\\Login.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicAuthentication\\Login.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicAuthentication\\Login.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicAuthentication\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CheckOTP.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicAuthentication\\CheckOTP.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicAuthentication\\CheckOTP.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicAuthentication\\CheckOTP.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicAuthentication\\CheckOTP.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicAuthentication\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicAuthentication\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicAuthentication\\ForgotPassword.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicAuthentication\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAACKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AdminTypeController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminTypeController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Admin\\AdminTypeController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminTypeController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Admin\\AdminTypeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "PublicModulesController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\PublicModulesController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Public\\PublicModulesController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\PublicModulesController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Public\\PublicModulesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminType\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\AdminType\\Index.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminType\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\AdminType\\Index.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAACcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\packages.config",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\packages.config",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\packages.config",
+              "RelativeToolTip": "QuanLyKhachSan\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-11-24T18:08:36.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicAuthentication\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicAuthentication\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicAuthentication\\ResetPassword.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicAuthentication\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAACKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PublicHomeController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\PublicHomeController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Public\\PublicHomeController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\PublicHomeController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Public\\PublicHomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminHome\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\AdminHome\\Index.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminHome\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\AdminHome\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminAuthentication\\Login.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\AdminAuthentication\\Login.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\AdminAuthentication\\Login.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\AdminAuthentication\\Login.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AdminHomeController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminHomeController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Admin\\AdminHomeController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminHomeController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Admin\\AdminHomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AdminBookingController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminBookingController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Admin\\AdminBookingController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminBookingController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Admin\\AdminBookingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AboutUs.cshtml",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicHome\\AboutUs.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Views\\PublicHome\\AboutUs.cshtml",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Views\\PublicHome\\AboutUs.cshtml",
+              "RelativeToolTip": "QuanLyKhachSan\\Views\\PublicHome\\AboutUs.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T18:08:36.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "RoomCommentDao.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Daos\\RoomCommentDao.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Daos\\RoomCommentDao.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Daos\\RoomCommentDao.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Daos\\RoomCommentDao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AdminUserController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminUserController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Admin\\AdminUserController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Admin\\AdminUserController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Admin\\AdminUserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "PublicUserController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\PublicUserController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Public\\PublicUserController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\PublicUserController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Public\\PublicUserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "flaticon.css",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\flaticon.css",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Content\\css\\flaticon.css",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\flaticon.css",
+              "RelativeToolTip": "QuanLyKhachSan\\Content\\css\\flaticon.css",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwCEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-24T18:08:36.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "aos.css",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\aos.css",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Content\\css\\aos.css",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\aos.css",
+              "RelativeToolTip": "QuanLyKhachSan\\Content\\css\\aos.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-24T18:08:36.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "icomoon.css",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\icomoon.css",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Content\\css\\icomoon.css",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\icomoon.css",
+              "RelativeToolTip": "QuanLyKhachSan\\Content\\css\\icomoon.css",
+              "ViewState": "AgIAADQTAAAAAAAAAAAowDcTAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-24T18:08:36.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "owl.carousel.min.css",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\owl.carousel.min.css",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Content\\css\\owl.carousel.min.css",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\owl.carousel.min.css",
+              "RelativeToolTip": "QuanLyKhachSan\\Content\\css\\owl.carousel.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWDQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-24T18:08:36.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "magnific-popup.css",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\magnific-popup.css",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Content\\css\\magnific-popup.css",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\magnific-popup.css",
+              "RelativeToolTip": "QuanLyKhachSan\\Content\\css\\magnific-popup.css",
+              "ViewState": "AgIAACMBAAAAAAAAAAAswDkBAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-24T18:08:36.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ionicons.min.css",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\ionicons.min.css",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Content\\css\\ionicons.min.css",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\ionicons.min.css",
+              "RelativeToolTip": "QuanLyKhachSan\\Content\\css\\ionicons.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARtQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-24T18:08:36.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "bootstrap-datepicker.css",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\bootstrap-datepicker.css",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Content\\css\\bootstrap-datepicker.css",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\bootstrap-datepicker.css",
+              "RelativeToolTip": "QuanLyKhachSan\\Content\\css\\bootstrap-datepicker.css",
+              "ViewState": "AgIAAOsBAAAAAAAAAAAiwO4BAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-24T18:08:36.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "jquery.timepicker.css",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\jquery.timepicker.css",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Content\\css\\jquery.timepicker.css",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\jquery.timepicker.css",
+              "RelativeToolTip": "QuanLyKhachSan\\Content\\css\\jquery.timepicker.css",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-24T18:08:36.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "owl.theme.default.min.css",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\owl.theme.default.min.css",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Content\\css\\owl.theme.default.min.css",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\owl.theme.default.min.css",
+              "RelativeToolTip": "QuanLyKhachSan\\Content\\css\\owl.theme.default.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-24T18:08:36.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "animate.css",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\animate.css",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Content\\css\\animate.css",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\animate.css",
+              "RelativeToolTip": "QuanLyKhachSan\\Content\\css\\animate.css",
+              "ViewState": "AgIAABINAAAAAAAAAAAowDANAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-24T18:08:36.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\style.css",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Content\\css\\style.css",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Content\\css\\style.css",
+              "RelativeToolTip": "QuanLyKhachSan\\Content\\css\\style.css",
+              "ViewState": "AgIAAFUkAAAAAAAAAADwv30kAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-24T18:08:36.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "PublicRoomController.cs",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\PublicRoomController.cs",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Controllers\\Public\\PublicRoomController.cs",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Controllers\\Public\\PublicRoomController.cs",
+              "RelativeToolTip": "QuanLyKhachSan\\Controllers\\Public\\PublicRoomController.cs",
+              "ViewState": "AQIAAL8AAAAAAAAAAAAqwMwAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T18:08:36.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Web.config",
+              "RelativeDocumentMoniker": "QuanLyKhachSan\\Web.config",
+              "ToolTip": "C:\\Users\\triph\\Downloads\\Booking_Web-main\\Booking_Web-main\\QuanLyKhachSan\\Web.config",
+              "RelativeToolTip": "QuanLyKhachSan\\Web.config",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAhwBcAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-11-24T18:08:36.694Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
